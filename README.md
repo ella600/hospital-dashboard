@@ -1,5 +1,3 @@
-# hospital-dashboard 
-
 # Hospital Patient & Visits Dashboard
 
 An interactive Power BI dashboard analysing patient demographics and hospital visit patterns — built to explore wait times, readmissions, bed occupancy, and department-level activity.
